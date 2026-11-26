@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
+<pre>
+ ____  _____ _   _ ____  
+|  _ \| ____| | | / ___| 
+| | | |  _| | | | \___ \ 
+| |_| | |___| |_| |___) |
+|____/|_____|\___/|____/ 
+</pre>
 
-<!--
-**raatz-deus/raatz-deus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`raatz-deus`** · *deterministic systems & software engineering*
 
-Here are some ideas to get you started:
+`[ status: building ]` · `[ system: online ]` · `[ cause -> effect ]`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### `// core`
+
+> *"The universe is deterministic. Every action is the result of a preceding cause."*
+
+* **Focus:** Software Engineering / Algorithms
+* **Stack:** `Python` · `C++` · `Git`
+* **Current state:** Exploring the architecture of code.
+
+---
+
+<div align="center">
+
+`[ 01 · projects ]` &nbsp;·&nbsp; `[ 02 · experiments ]` &nbsp;·&nbsp; `[ 03 · logs ]`
+
+</div>
